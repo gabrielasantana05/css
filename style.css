@@ -1,0 +1,62 @@
+a{
+    color:pink;
+    text-decoration:none;
+}
+
+
+a:hover{
+    color:red
+}
+
+a:visited{
+    color:orange
+}
+
+a:active{
+    color:darkred
+}
+
+
+button{
+    background:pink;
+    padding:15px;
+    border-radius: 25px;
+
+}
+
+button:hover{
+    color:red;
+    width:100px;
+
+}
+
+button:active{
+    color:darkred
+}
+
+input{
+    border:2px dotted darkred;
+    background-color: pink;
+}
+
+input:focus{
+    border:2px solid purple;
+}
+
+.card p{
+    color:rgb(86, 86, 133)
+}
+
+.card h3{
+    background-color: cadetblue;
+    padding:25px;
+}
+
+.card p:hover{
+    color:darkred
+
+}
+
+.card{
+   margin:40px; 
+}
